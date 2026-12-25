@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONE DAY TRIP: ศรีราชา & อ่างเก็บน้ำบางพระ (27 ธ.ค. 2569)</title>
+
+  <!-- Google Fonts: Mali (หัวข้อ/ลายมือ) & Kanit (เนื้อหา) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF6F0',
+            pastelBlue: '#A5C9D7',
+            skyDeep: '#5A9EC9',
+            coralPink: '#F48C9C',
+            softPeach: '#FCDFD3',
+            stickyYellow: '#FFF6CC',
+            inkBrown: '#4A3F35',
+            inkMuted: '#7D6E63',
+          },
+          fontFamily: {
+            mali: ['Mali', 'cursive'],
+            kanit: ['Kanit', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* พื้นหลังกระดาษสมุดบันทึก (Subtle Paper Texture) */
+    body {
+      background-color: #FAF6F0;
+      background-image:
+        radial-gradient(rgba(165, 201, 215, 0.22) 1px, transparent 1px),
+        radial-gradient(rgba(244, 140, 156, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+      color: #4A3F35;
+      font-family: 'Kanit', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* หัวข้อสไตล์สติกเกอร์ขอบขาว */
+    .sticker-title {
+      color: #FFFFFF;
+      text-shadow:
+        -3px -3px 0 #5A9EC9,
+         3px -3px 0 #5A9EC9,
+        -3px  3px 0 #5A9EC9,
+         3px  3px 0 #5A9EC9,
+         0px  6px 14px rgba(90, 158, 201, 0.35);
+      letter-spacing: 0.06em;
+    }
+
+    /* เงากระดาษนุ่มนวล */
+    .paper-shadow {
+      box-shadow: 0 10px 25px -8px rgba(74, 63, 53, 0.12), 0 4px 10px -4px rgba(74, 63, 53, 0.06);
+    }
+
+    /* เทปกาวสีครีมกึ่งโปร่งใส */
+    .washi-tape {
+      background: rgba(255, 243, 214, 0.78);
+      border-left: 2px dashed rgba(212, 189, 148, 0.6);
+      border-right: 2px dashed rgba(212, 189, 148, 0.6);
+      box-shadow: 0 2px 5px rgba(74, 63, 53, 0.08);
+      backdrop-filter: blur(2px);
+    }
+
+    .washi-tape-pink {
+      background: rgba(244, 140, 156, 0.38);
+      border-left: 2px dashed rgba(244, 140, 156, 0.55);
+      border-right: 2px dashed rgba(244, 140, 156, 0.55);
+    }
+
+    /* กรอบโพลารอยด์ */
+    .polaroid-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .polaroid-card:hover {
+      transform: rotate(0deg) scale(1.04) translateY(-4px) !important;
+      box-shadow: 0 18px 32px -10px rgba(74, 63, 53, 0.2);
+      z-index: 20;
+    }
+
+    /* แอนิเมชันก้อนเมฆลอยช้าๆ */
+    @keyframes floatCloud {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(18px) translateY(-6px); }
+    }
+    @keyframes floatCloudReverse {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(-20px) translateY(6px); }
+    }
+    .animate-cloud-slow {
+      animation: floatCloud 10s ease-in-out infinite;
+    }
+    .animate-cloud-reverse {
+      animation: floatCloudReverse 13s ease-in-out infinite;
+    }
+
+    /* แอนิเมชันเกล็ดหิมะ/ลมหนาวลอยเบาๆ */
+    @keyframes snowDrift {
+      0% { transform: translateY(-10px) translateX(0) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.85; }
+      85% { opacity: 0.85; }
+      100% { transform: translateY(340px) translateX(25px) rotate(180deg); opacity: 0; }
+    }
+    .snowflake {
+      position: absolute;
+      top: -12px;
+      color: #ffffff;
+      pointer-events: none;
+      animation: snowDrift linear infinite;
+    }
+
+    /* เอฟเฟกต์ไฮไลต์การ์ดเมื่อคลิกจากแผนที่ */
+    @keyframes highlightPulse {
+      0% { box-shadow: 0 0 0 0 rgba(244, 140, 156, 0.75); transform: scale(1); }
+      35% { box-shadow: 0 0 0 14px rgba(244, 140, 156, 0); transform: scale(1.03); }
+      70% { box-shadow: 0 0 0 0 rgba(244, 140, 156, 0.55); transform: scale(1.015); }
+      100% { box-shadow: 0 0 0 14px rgba(244, 140, 156, 0); transform: scale(1); }
+    }
+    .timeline-highlight {
+      animation: highlightPulse 1.3s ease-out 2;
+      border-color: #F48C9C !important;
+      background-color: #FFE7DF !important;
+    }
+
+    /* ปรับแต่ง Range Slider ให้เข้าธีมพาสเทล */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 999px;
+      background: #E8DFD5;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #F48C9C;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(74, 63, 53, 0.22);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    /* ซ่อน Scrollbar ของ Modal เมื่อไม่จำเป็น */
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #D6C9BC;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-coralPink/30 selection:text-inkBrown">
+
+  <!-- ==================== 1. HERO SECTION & COUNTDOWN ==================== -->
+  <header class="relative overflow-hidden bg-gradient-to-b from-[#8EC5DF] via-[#A5C9D7] to-[#FAF6F0] pt-12 pb-20 sm:pt-16 sm:pb-28 px-4">
+    <!-- เกล็ดหิมะ / ลมหนาวลอยช้าๆ (สร้างด้วย JS) -->
+    <div id="snow-container" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
+
+    <!-- ก้อนเมฆ SVG น่ารักๆ -->
+    <svg class="animate-cloud-slow absolute top-8 left-4 sm:left-16 w-28 sm:w-40 text-white/80 pointer-events-none" viewBox="0 0 200 100" fill="currentColor">
+      <path d="M45 80h110a25 25 0 0 0 5-49.5A38 38 0 0 0 88 22a30 30 0 0 0-46 21A22 22 0 0 0 45 80z"/>
+    </svg>
+    <svg class="animate-cloud-reverse absolute top-20 right-2 sm:right-20 w-32 sm:w-48 text-white/70 pointer-events-none" viewBox="0 0 200 100" fill="currentColor">
+      <path d="M40 82h118a24 24 0 0 0 4-47.5A36 36 0 0 0 92 20a28 28 0 0 0-48 20A22 22 0 0 0 40 82z"/>
+    </svg>
+    <svg class="animate-cloud-slow hidden md:block absolute bottom-24 left-1/4 w-24 text-white/55 pointer-events-none" viewBox="0 0 200 100" fill="currentColor">
+      <path d="M45 80h110a25 25 0 0 0 5-49.5A38 38 0 0 0 88 22a30 30 0 0 0-46 21A22 22 0 0 0 45 80z"/>
+    </svg>
+
+    <div class="relative z-10 max-w-4xl mx-auto text-center">
+      <!-- ป้าย Pill Badge สีชมพูคอรัล -->
+      <div class="inline-flex items-center gap-2 bg-coralPink text-white font-mali font-semibold text-sm sm:text-base px-5 py-2 rounded-full shadow-md border-2 border-white/80 mb-5">
+        <span>✨</span>
+        <span>ONE DAY TRIP • 27 ธ.ค. 2569</span>
+        <span>🚗</span>
+      </div>
+
+      <!-- หัวข้อใหญ่ SRIRACHA ขอบขาว -->
+      <h1 class="font-mali font-bold text-5xl sm:text-7xl md:text-8xl sticker-title leading-tight mb-3">
+        SRIRACHA
+      </h1>
+
+      <!-- คำโปรย -->
+      <p class="font-mali text-lg sm:text-2xl text-inkBrown font-semibold bg-white/70 backdrop-blur-sm inline-block px-5 py-2 rounded-2xl border border-white/80 shadow-sm mb-8">
+        ศรีราชา &amp; อ่างเก็บน้ำบางพระ — วันชิลๆ รับลมหนาว ❄️🌊
+      </p>
+
+      <!-- กล่องนับถอยหลัง (Countdown Timer) -->
+      <div class="max-w-xl mx-auto bg-white/85 backdrop-blur-md rounded-3xl p-5 sm:p-6 paper-shadow border-2 border-dashed border-pastelBlue mb-8">
+        <p class="font-mali text-sm sm:text-base text-skyDeep font-semibold mb-3 flex items-center justify-center gap-2">
+          <span>⏰</span>
+          <span id="countdown-label">นับถอยหลังสู่เวลาล้อหมุน (27 ธ.ค. 2569 • 08:30 น.)</span>
+        </p>
+        <div class="grid grid-cols-4 gap-2 sm:gap-4" id="countdown-grid">
+          <div class="bg-cream rounded-2xl p-3 border border-pastelBlue/40">
+            <div id="cd-days" class="font-mali font-bold text-2xl sm:text-4xl text-skyDeep">00</div>
+            <div class="text-xs sm:text-sm text-inkMuted mt-0.5">วัน</div>
+          </div>
+          <div class="bg-cream rounded-2xl p-3 border border-pastelBlue/40">
+            <div id="cd-hours" class="font-mali font-bold text-2xl sm:text-4xl text-skyDeep">00</div>
+            <div class="text-xs sm:text-sm text-inkMuted mt-0.5">ชั่วโมง</div>
+          </div>
+          <div class="bg-cream rounded-2xl p-3 border border-pastelBlue/40">
+            <div id="cd-mins" class="font-mali font-bold text-2xl sm:text-4xl text-coralPink">00</div>
+            <div class="text-xs sm:text-sm text-inkMuted mt-0.5">นาที</div>
+          </div>
+          <div class="bg-cream rounded-2xl p-3 border border-pastelBlue/40">
+            <div id="cd-secs" class="font-mali font-bold text-2xl sm:text-4xl text-coralPink">00</div>
+            <div class="text-xs sm:text-sm text-inkMuted mt-0.5">วินาที</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ปุ่มเริ่มดูแพลนเที่ยว -->
+      <a href="#weather-section" class="inline-flex items-center gap-2.5 bg-skyDeep hover:bg-[#498CB8] text-white font-mali font-bold text-base sm:text-lg px-8 py-3.5 rounded-full shadow-lg hover:shadow-xl transition-all duration-200 hover:-translate-y-0.5 border-2 border-white">
+        <span>เริ่มดูแพลนเที่ยว</span>
+        <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 pb-20">
+
+    <!-- ==================== 2. WEATHER WIDGET ==================== -->
+    <section id="weather-section" class="scroll-mt-6">
+      <div class="relative bg-white rounded-3xl p-6 sm:p-8 paper-shadow border-2 border-pastelBlue/50">
+        <!-- เทปกาวตกแต่งด้านบน -->
+        <div class="washi-tape absolute -top-3 left-1/2 -translate-x-1/2 w-28 h-7 rounded-sm -rotate-1"></div>
+
+        <!-- หัวข้อ Weather -->
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b-2 border-dashed border-pastelBlue/40">
+          <div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-medium bg-pastelBlue/25 text-skyDeep px-3 py-1 rounded-full mb-2">
+              <span>🌤️</span> พยากรณ์อากาศประจำทริป
+            </div>
+            <h2 class="font-mali font-bold text-xl sm:text-2xl text-inkBrown">
+              ศรีราชา–บางพระ (ชลบุรี) • วันอาทิตย์ที่ 27 ธ.ค. 2569
+            </h2>
+            <p class="text-sm sm:text-base text-inkMuted mt-1">
+              อากาศเย็นในตอนเช้า ลมแรง ท้องฟ้าโปร่ง เหมาะแก่การถ่ายรูปสุดๆ
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <div class="bg-pastelBlue/20 rounded-2xl px-4 py-2.5 text-center border border-pastelBlue/40">
+              <div class="text-xs text-inkMuted">เช้าเย็นสบาย</div>
+              <div class="font-mali font-bold text-lg text-skyDeep">16–24°C</div>
+            </div>
+            <div class="bg-softPeach/70 rounded-2xl px-4 py-2.5 text-center border border-coralPink/30">
+              <div class="text-xs text-inkMuted">ช่วงบ่ายแดดอุ่น</div>
+              <div class="font-mali font-bold text-lg text-coralPink">29–34°C</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- แท็บสลับดู 3 ช่วงเวลา -->
+        <div class="mt-6">
+          <div class="flex flex-wrap gap-2 sm:gap-3 mb-5" role="tablist">
+            <button onclick="switchWeatherTab('morning')" id="tab-morning"
+              class="weather-tab flex-1 sm:flex-none font-mali font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full transition-all cursor-pointer bg-skyDeep text-white shadow-sm">
+              🌅 ช่วงเช้า
+            </button>
+            <button onclick="switchWeatherTab('afternoon')" id="tab-afternoon"
+              class="weather-tab flex-1 sm:flex-none font-mali font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full transition-all cursor-pointer bg-cream text-inkBrown hover:bg-pastelBlue/30">
+              ☀️ ช่วงบ่าย
+            </button>
+            <button onclick="switchWeatherTab('evening')" id="tab-evening"
+              class="weather-tab flex-1 sm:flex-none font-mali font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full transition-all cursor-pointer bg-cream text-inkBrown hover:bg-pastelBlue/30">
+              🌇 ช่วงเย็น
+            </button>
+          </div>
+
+          <!-- เนื้อหาของแท็บที่เลือก -->
+          <div id="weather-tab-content" class="bg-cream rounded-2xl p-5 border border-pastelBlue/30 flex flex-col sm:flex-row items-start sm:items-center gap-4 transition-all">
+            <!-- Render โดย JS -->
+          </div>
+        </div>
+
+        <!-- ป้ายแจ้งเตือนคลื่นลมทะเล -->
+        <div class="mt-5 bg-stickyYellow/90 border border-amber-300/70 rounded-2xl px-4 py-3 flex items-start sm:items-center gap-3 text-sm text-inkBrown">
+          <span class="text-xl shrink-0">🌊</span>
+          <p>
+            <strong class="font-mali text-amber-800">ข้อควรระวัง:</strong>
+            ทะเลมีคลื่นสูงประมาณ <strong>1–2 เมตร</strong> เน้นเที่ยวฝั่งแผ่นดิน เดินรับลมบนเกาะลอย และนั่งชิลริมอ่างเก็บน้ำบางพระจะสบายที่สุดครับ
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. INTERACTIVE TIMELINE & POLAROID GALLERY ==================== -->
+    <section id="timeline-section" class="scroll-mt-6">
+      <div class="text-center mb-10">
+        <span class="inline-block font-mali text-sm font-semibold text-coralPink bg-coralPink/15 px-4 py-1 rounded-full mb-2">
+          📸 Scrapbook &amp; Itinerary
+        </span>
+        <h2 class="font-mali font-bold text-2xl sm:text-4xl text-inkBrown">
+          แพลนเที่ยว 8 จุดสุดชิล &amp; อัลบั้มโพลารอยด์
+        </h2>
+        <p class="text-sm sm:text-base text-inkMuted mt-2">
+          คลิกที่รูปโพลารอยด์หรือกล่องเวลาเพื่อดูรีวิว จุดถ่ายรูป และพิกัด Google Maps ได้เลย!
+        </p>
+      </div>
+
+      <!-- แถบ Progress Checklist -->
+      <div class="max-w-2xl mx-auto bg-white rounded-3xl p-4 sm:p-5 paper-shadow border border-pastelBlue/40 mb-10">
+        <div class="flex items-center justify-between mb-2">
+          <span class="font-mali font-semibold text-sm sm:text-base text-inkBrown flex items-center gap-2">
+            <span>🎒</span> ความคืบหน้าทริปของเรา
+          </span>
+          <span id="progress-text" class="font-mali font-bold text-sm sm:text-base text-coralPink">
+            เที่ยวครบแล้ว 0/8 จุด
+          </span>
+        </div>
+        <div class="w-full h-3.5 bg-cream rounded-full overflow-hidden border border-pastelBlue/30">
+          <div id="progress-bar" class="h-full bg-gradient-to-r from-pastelBlue via-skyDeep to-coralPink rounded-full transition-all duration-500" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- 2 คอลัมน์: ซ้าย โพลารอยด์ / ขวา ไทม์ไลน์ -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- คอลัมน์ซ้าย: แกลเลอรีโพลารอยด์ -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="flex items-center justify-between mb-4 px-1">
+            <h3 class="font-mali font-bold text-lg text-skyDeep flex items-center gap-2">
+              <span>📷</span> ไฮไลต์มุมถ่ายรูป
+            </h3>
+            <span class="text-xs text-inkMuted">แตะเพื่อดูรีวิวเต็ม</span>
+          </div>
+          <div id="polaroid-gallery" class="grid grid-cols-2 gap-5 sm:gap-6">
+            <!-- Render โดย JS -->
+          </div>
+        </div>
+
+        <!-- คอลัมน์ขวา: ไทม์ไลน์รายการเดินทาง 8 จุด -->
+        <div class="lg:col-span-7 order-1 lg:order-2">
+          <div class="flex items-center justify-between mb-4 px-1">
+            <h3 class="font-mali font-bold text-lg text-coralPink flex items-center gap-2">
+              <span>🗓️</span> ตารางเวลา (ติ๊กถูก ✓ เมื่อเช็กอินแล้ว)
+            </h3>
+            <button onclick="resetTimelineChecks()" class="text-xs text-inkMuted hover:text-coralPink underline cursor-pointer">
+              รีเซ็ตทั้งหมด
+            </button>
+          </div>
+          <div id="timeline-list" class="space-y-3.5">
+            <!-- Render โดย JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE ROUTE MAP & STICKY NOTE ==================== -->
+    <section id="map-section" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+      <!-- แผนที่เส้นทาง SVG -->
+      <div class="lg:col-span-8 bg-white rounded-3xl p-6 sm:p-7 paper-shadow border-2 border-pastelBlue/50 relative overflow-hidden">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="font-mali font-bold text-xl sm:text-2xl text-inkBrown flex items-center gap-2">
+              <span>🗺️</span> แผนที่เส้นทางย่อ (Mini Route Map)
+            </h2>
+            <p class="text-xs sm:text-sm text-inkMuted">กดที่หมุดสถานที่เพื่อเลื่อนไปไฮไลต์การ์ดในไทม์ไลน์ได้เลย</p>
+          </div>
+          <span class="text-xs font-mali bg-pastelBlue/25 text-skyDeep px-3 py-1 rounded-full self-start sm:self-center">
+            ระยะทางรวม ~130 กม. / ขาไป
+          </span>
+        </div>
+
+        <!-- SVG เส้นทางโค้งน่ารักๆ -->
+        <div class="bg-cream rounded-2xl p-3 sm:p-4 border border-dashed border-pastelBlue/60 overflow-x-auto">
+          <svg viewBox="0 0 720 260" class="w-full min-w-[540px] h-auto select-none" role="img" aria-label="แผนที่เส้นทาง กรุงเทพฯ ไป ศรีราชา และ อ่างเก็บน้ำบางพระ">
+            <!-- พื้นหลังทะเลและภูเขาตกแต่ง -->
+            <path d="M0 200 Q 120 185, 240 210 T 480 205 T 720 190 L 720 260 L 0 260 Z" fill="#A5C9D7" opacity="0.22"/>
+            <path d="M165 95 L195 52 L225 95 Z" fill="#A5C9D7" opacity="0.3"/>
+            <path d="M195 95 L220 62 L245 95 Z" fill="#5A9EC9" opacity="0.2"/>
+
+            <!-- เส้นประโค้งเชื่อม 5 หมุดหลัก -->
+            <path d="M 75 145 C 145 75, 185 75, 235 120 S 330 185, 395 115 S 510 65, 555 145 S 620 175, 650 115"
+              fill="none" stroke="#5A9EC9" stroke-width="4" stroke-dasharray="9 8" stroke-linecap="round"/>
+
+            <!-- หมุด 1: กรุงเทพฯ (index 0) -->
+            <g class="cursor-pointer group" onclick="highlightTimelineItem(0)">
+              <circle cx="75" cy="145" r="22" fill="#F48C9C" opacity="0.2" class="group-hover:opacity-40 transition"/>
+              <circle cx="75" cy="145" r="14" fill="#F48C9C" stroke="#FFFFFF" stroke-width="3"/>
+              <text x="75" y="150" text-anchor="middle" font-size="13">🚗</text>
+              <text x="75" y="182" text-anchor="middle" font-family="Mali" font-weight="700" font-size="13" fill="#4A3F35">1. กรุงเทพฯ</text>
+              <text x="75" y="198" text-anchor="middle" font-family="Kanit" font-size="11" fill="#7D6E63">08:30 น.</text>
+            </g>
+
+            <!-- หมุด 2: เขาเขียว (index 1) -->
+            <g class="cursor-pointer group" onclick="highlightTimelineItem(1)">
+              <circle cx="235" cy="120" r="22" fill="#5A9EC9" opacity="0.2" class="group-hover:opacity-40 transition"/>
+              <circle cx="235" cy="120" r="14" fill="#5A9EC9" stroke="#FFFFFF" stroke-width="3"/>
+              <text x="235" y="125" text-anchor="middle" font-size="13">🦛</text>
+              <text x="235" y="157" text-anchor="middle" font-family="Mali" font-weight="700" font-size="13" fill="#4A3F35">2. เขาเขียว</text>
+              <text x="235" y="173" text-anchor="middle" font-family="Kanit" font-size="11" fill="#7D6E63">10:00 น.</text>
+            </g>
+
+            <!-- หมุด 3: เขาพระครู (index 2) -->
+            <g class="cursor-pointer group" onclick="highlightTimelineItem(2)">
+              <circle cx="395" cy="115" r="22" fill="#F48C9C" opacity="0.2" class="group-hover:opacity-40 transition"/>
+              <circle cx="395" cy="115" r="14" fill="#F48C9C" stroke="#FFFFFF" stroke-width="3"/>
+              <text x="395" y="120" text-anchor="middle" font-size="13">🙏</text>
+              <text x="395" y="152" text-anchor="middle" font-family="Mali" font-weight="700" font-size="13" fill="#4A3F35">3. เขาพระครู</text>
+              <text x="395" y="168" text-anchor="middle" font-family="Kanit" font-size="11" fill="#7D6E63">12:00 น.</text>
+            </g>
+
+            <!-- หมุด 4: เกาะลอย (index 4) -->
+            <g class="cursor-pointer group" onclick="highlightTimelineItem(4)">
+              <circle cx="555" cy="145" r="22" fill="#5A9EC9" opacity="0.2" class="group-hover:opacity-40 transition"/>
+              <circle cx="555" cy="145" r="14" fill="#5A9EC9" stroke="#FFFFFF" stroke-width="3"/>
+              <text x="555" y="150" text-anchor="middle" font-size="13">🌊</text>
+              <text x="555" y="182" text-anchor="middle" font-family="Mali" font-weight="700" font-size="13" fill="#4A3F35">4. เกาะลอย</text>
+              <text x="555" y="198" text-anchor="middle" font-family="Kanit" font-size="11" fill="#7D6E63">15:00 น.</text>
+            </g>
+
+            <!-- หมุด 5: อ่างเก็บน้ำบางพระ (index 5) -->
+            <g class="cursor-pointer group" onclick="highlightTimelineItem(5)">
+              <circle cx="650" cy="115" r="24" fill="#F48C9C" opacity="0.25" class="group-hover:opacity-45 transition"/>
+              <circle cx="650" cy="115" r="15" fill="#F48C9C" stroke="#FFFFFF" stroke-width="3"/>
+              <text x="650" y="120" text-anchor="middle" font-size="13">🌅</text>
+              <text x="642" y="152" text-anchor="middle" font-family="Mali" font-weight="700" font-size="12.5" fill="#4A3F35">5. อ่างบางพระ</text>
+              <text x="642" y="168" text-anchor="middle" font-family="Kanit" font-size="11" fill="#7D6E63">16:45 น.</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- กระดาษโน้ต (Sticky Note) -->
+      <div class="lg:col-span-4 flex items-center">
+        <div class="relative w-full bg-stickyYellow rounded-2xl p-6 sm:p-7 paper-shadow border border-amber-200/80 transform lg:rotate-1 hover:rotate-0 transition-transform duration-300">
+          <!-- เทปกาวสีชมพูด้านบน -->
+          <div class="washi-tape-pink absolute -top-3.5 left-1/2 -translate-x-1/2 w-24 h-7 rounded-sm -rotate-2"></div>
+
+          <h3 class="font-mali font-bold text-xl text-inkBrown mb-4 flex items-center gap-2">
+            <span>📝</span> โน้ตลับฉบับสายชิล
+          </h3>
+          <ul class="space-y-3 font-mali text-sm sm:text-base text-inkBrown/90 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="text-coralPink mt-0.5">✿</span>
+              <span>ถ้าเวลาเหลือ แวะถ่ายรูปฟีลญี่ปุ่นที่ <strong>J-Park Sriracha</strong> ได้นะ อยู่ทางผ่านเลย!</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-skyDeep mt-0.5">✿</span>
+              <span>พก<strong>เสื้อคลุมกันลม</strong>ติดรถไว้ด้วย ช่วงเช้าที่เขาเขียวและตอนเย็นริมอ่างบางพระลมแรงมาก</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-600 mt-0.5">✿</span>
+              <span>ขากลับวันอาทิตย์ เผื่อเวลารถติดช่วงมอเตอร์เวย์สาย 7 ไว้สัก 20–30 นาที จะได้ไม่รีบ</span>
+            </li>
+          </ul>
+          <div class="mt-5 pt-3 border-t border-dashed border-amber-300/80 text-right font-mali text-xs text-inkMuted">
+            — ขอให้เป็นวันอาทิตย์ที่น่ารักนะ ✨
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. MINI TOOLS: PACKING CHECKLIST & BUDGET ESTIMATOR ==================== -->
+    <section id="tools-section" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- เครื่องมือ 1: เช็กลิสต์ของที่ต้องเตรียม -->
+      <div class="bg-white rounded-3xl p-6 sm:p-7 paper-shadow border-2 border-pastelBlue/40 flex flex-col">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="font-mali font-bold text-xl text-inkBrown flex items-center gap-2">
+            <span>🧳</span> เช็กลิสต์ของที่ต้องเตรียม
+          </h2>
+          <span id="packing-count" class="font-mali text-xs sm:text-sm font-semibold bg-pastelBlue/25 text-skyDeep px-3 py-1 rounded-full">
+            เตรียมแล้ว 0/6
+          </span>
+        </div>
+
+        <!-- รายการของ -->
+        <div id="packing-list" class="space-y-2.5 flex-1 mb-5">
+          <!-- Render โดย JS -->
+        </div>
+
+        <!-- ช่องเพิ่มของเอง -->
+        <form onsubmit="addPackingItem(event)" class="flex gap-2">
+          <input id="new-packing-input" type="text" placeholder="เพิ่มของที่อยากพกไป เช่น กล้องฟิล์ม..."
+            class="flex-1 bg-cream border border-pastelBlue/50 rounded-full px-4 py-2.5 text-sm focus:outline-none focus:border-skyDeep" />
+          <button type="submit"
+            class="bg-coralPink hover:bg-[#e77688] text-white font-mali font-semibold text-sm px-5 py-2.5 rounded-full shadow-sm transition cursor-pointer shrink-0">
+            + เพิ่ม
+          </button>
+        </form>
+      </div>
+
+      <!-- เครื่องมือ 2: คำนวณงบประมาณทริป -->
+      <div class="bg-white rounded-3xl p-6 sm:p-7 paper-shadow border-2 border-softPeach flex flex-col justify-between">
+        <div>
+          <h2 class="font-mali font-bold text-xl text-inkBrown flex items-center gap-2 mb-5">
+            <span>💰</span> คำนวณงบประมาณทริป (Budget Estimator)
+          </h2>
+
+          <!-- จำนวนคน -->
+          <div class="bg-cream rounded-2xl p-4 mb-5 flex items-center justify-between border border-pastelBlue/30">
+            <div>
+              <div class="font-mali font-semibold text-sm sm:text-base text-inkBrown">จำนวนผู้ร่วมทริป</div>
+              <div class="text-xs text-inkMuted">ปรับจำนวนคนเพื่อหารค่าใช้จ่าย</div>
+            </div>
+            <div class="flex items-center gap-3">
+              <button onclick="changePeople(-1)" class="w-9 h-9 rounded-full bg-white border border-pastelBlue text-skyDeep font-bold text-lg hover:bg-pastelBlue/20 cursor-pointer">−</button>
+              <span id="people-count" class="font-mali font-bold text-2xl text-inkBrown w-8 text-center">4</span>
+              <button onclick="changePeople(1)" class="w-9 h-9 rounded-full bg-white border border-pastelBlue text-skyDeep font-bold text-lg hover:bg-pastelBlue/20 cursor-pointer">+</button>
+            </div>
+          </div>
+
+          <!-- Sliders ค่าใช้จ่าย -->
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="text-inkBrown">⛽ ค่าน้ำมัน + ทางด่วน (รวมทั้งคัน)</span>
+                <span id="val-fuel" class="font-mali font-bold text-skyDeep">1,000 ฿</span>
+              </div>
+              <input id="slider-fuel" type="range" min="300" max="3000" step="50" value="1000" oninput="updateBudget()" class="w-full" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="text-inkBrown">🍽️ ค่าอาหาร + คาเฟ่ (รวมทุกคน)</span>
+                <span id="val-food" class="font-mali font-bold text-coralPink">2,400 ฿</span>
+              </div>
+              <input id="slider-food" type="range" min="500" max="8000" step="100" value="2400" oninput="updateBudget()" class="w-full" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="text-inkBrown">🎟️ ค่าเข้าสวนสัตว์ + ค่าจอดรถ/อื่นๆ (รวมทุกคน)</span>
+                <span id="val-ticket" class="font-mali font-bold text-amber-600">900 ฿</span>
+              </div>
+              <input id="slider-ticket" type="range" min="0" max="4000" step="50" value="900" oninput="updateBudget()" class="w-full" />
+            </div>
+          </div>
+        </div>
+
+        <!-- สรุปยอด -->
+        <div class="mt-6 pt-5 border-t-2 border-dashed border-softPeach grid grid-cols-2 gap-3">
+          <div class="bg-cream rounded-2xl p-3.5 text-center">
+            <div class="text-xs text-inkMuted mb-1">ยอดรวมทั้งทริป</div>
+            <div id="total-budget" class="font-mali font-bold text-xl sm:text-2xl text-inkBrown">4,300 ฿</div>
+          </div>
+          <div class="bg-softPeach/70 rounded-2xl p-3.5 text-center border border-coralPink/30">
+            <div class="text-xs text-inkBrown/80 mb-1">เฉลี่ยต่อคน</div>
+            <div id="per-person-budget" class="font-mali font-bold text-xl sm:text-2xl text-coralPink">1,075 ฿</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-8 px-4 border-t border-dashed border-pastelBlue/50 bg-white/50">
+    <p class="font-mali text-sm text-inkMuted">
+      Made with 🤍 for <strong>ONE DAY TRIP: ศรีราชา &amp; อ่างเก็บน้ำบางพระ</strong> • 27 ธ.ค. 2569
+    </p>
+  </footer>
+
+  <!-- ==================== MODAL รีวิวสถานที่ ==================== -->
+  <div id="place-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-inkBrown/50 backdrop-blur-sm" onclick="closeModalOnBackdrop(event)">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto custom-scroll paper-shadow border-2 border-pastelBlue/50 relative animate-[fadeIn_0.2s_ease-out]">
+      <!-- ปุ่มปิด -->
+      <button onclick="closeModal()" aria-label="ปิดหน้าต่าง"
+        class="absolute top-3.5 right-3.5 z-10 w-9 h-9 rounded-full bg-white/90 hover:bg-coralPink hover:text-white text-inkBrown font-bold shadow-md flex items-center justify-center transition cursor-pointer">
+        ✕
+      </button>
+
+      <!-- รูปสถานที่ขนาดใหญ่ -->
+      <div class="relative h-56 sm:h-64 bg-pastelBlue/20 overflow-hidden rounded-t-3xl">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+        <div id="modal-time-badge" class="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm font-mali font-bold text-xs sm:text-sm text-skyDeep px-3.5 py-1 rounded-full shadow">
+          00:00 น.
+        </div>
+      </div>
+
+      <!-- รายละเอียด -->
+      <div class="p-6">
+        <div class="flex items-start justify-between gap-3 mb-2">
+          <h3 id="modal-title" class="font-mali font-bold text-xl sm:text-2xl text-inkBrown">ชื่อสถานที่</h3>
+          <span id="modal-rating" class="shrink-0 bg-stickyYellow text-amber-700 font-mali font-bold text-sm px-3 py-1 rounded-full border border-amber-200">
+            ⭐ 4.8/5
+          </span>
+        </div>
+
+        <p id="modal-review" class="text-sm sm:text-base text-inkMuted leading-relaxed mb-4">
+          รีวิวสถานที่...
+        </p>
+
+        <!-- กล่องข้อมูลเพิ่มเติม -->
+        <div class="bg-cream rounded-2xl p-4 space-y-2.5 text-sm border border-pastelBlue/30 mb-5">
+          <div class="flex items-start gap-2.5">
+            <span class="shrink-0">📸</span>
+            <div><strong class="text-inkBrown">จุดถ่ายรูปห้ามพลาด:</strong> <span id="modal-photo-spot" class="text-inkMuted"></span></div>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="shrink-0">🕒</span>
+            <div><strong class="text-inkBrown">เวลาเปิด–ปิด:</strong> <span id="modal-hours" class="text-inkMuted"></span></div>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="shrink-0">🎟️</span>
+            <div><strong class="text-inkBrown">ค่าเข้าชม/ค่าใช้จ่าย:</strong> <span id="modal-cost" class="text-inkMuted"></span></div>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="shrink-0">🅿️</span>
+            <div><strong class="text-inkBrown">ที่จอดรถ:</strong> <span id="modal-parking" class="text-inkMuted"></span></div>
+          </div>
+        </div>
+
+        <!-- ปุ่มเปิดใน Google Maps -->
+        <a id="modal-map-link" href="#" target="_blank" rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center gap-2 bg-skyDeep hover:bg-[#498CB8] text-white font-mali font-bold text-base py-3 rounded-full shadow-md transition">
+          <span>📍</span>
+          <span>เปิดใน Google Maps</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // ---------- 1. ข้อมูลสถานที่ 8 จุด ----------
+    const tripPlaces = [
+      {
+        id: 0,
+        time: '08:30 น.',
+        title: 'ออกเดินทางจากกรุงเทพฯ',
+        emoji: '🚗',
+        caption: 'ล้อหมุนรับลมหนาว!',
+        rating: '4.9/5',
+        image: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80',
+        review: 'ออกเดินทางเช้าวันอาทิตย์ผ่านมอเตอร์เวย์สาย 7 แวะพักจุดพักรถบางปะกงซื้อกาแฟร้อนๆ และขนมรองท้อง บรรยากาศยามเช้าขับสบายมาก',
+        photoSpot: 'ถ่ายรูปคู่แก้วกาแฟในรถพร้อมแสงแดดอ่อนๆ ยามเช้า',
+        hours: 'ออกเดินทาง 08:30 น. (ใช้เวลา ~1 ชม. 30 นาที)',
+        cost: 'ค่าทางด่วนมอเตอร์เวย์ ~105 บาท/เที่ยว',
+        parking: 'จุดพักรถมอเตอร์เวย์มีที่จอดกว้างขวาง',
+        mapUrl: 'https://www.google.com/maps/dir/Bangkok/Khao+Kheow+Open+Zoo',
+        showInPolaroid: false,
+      },
+      {
+        id: 1,
+        time: '10:00 น.',
+        title: 'สวนสัตว์เปิดเขาเขียว',
+        emoji: '🦛',
+        caption: 'หาน้องหมูเด้ง & คาปิบาร่า',
+        rating: '4.8/5',
+        image: 'https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=800&q=80',
+        review: 'ไฮไลต์สุดน่ารัก! แวะดูน้องหมูเด้ง ฮิปโปแคระ คาปิบาร่า เพนกวิน และให้อาหารยีราฟ ช่วงเช้าอากาศ 20°C ต้นๆ เดินเพลินไม่ร้อนเลย แนะนำเช่ารถกอล์ฟขับชมรอบสวนสัตว์จะชิลมาก',
+        photoSpot: 'โซนฮิปโปแคระ, สะพานให้อาหารยีราฟ และโซนเพนกวินพาเหรด',
+        hours: '08:00 – 17:00 น.',
+        cost: 'ผู้ใหญ่ 200 บาท / รถยนต์ 80 บาท (เช่ารถกอล์ฟ ~500 บาท)',
+        parking: 'มีลานจอดรถขนาดใหญ่และสามารถขับรถวนด้านในได้',
+        mapUrl: 'https://www.google.com/maps/search/?api=1&query=สวนสัตว์เปิดเขาเขียว+ชลบุรี',
+        showInPolaroid: true,
+      },
+      {
+        id: 2,
+        time: '12:00 น.',
+        title: 'ไหว้พระสำนักสงฆ์เขาพระครู',
+        emoji: '🙏',
+        caption: 'ชมวิวเมืองศรีราชา & ลูกแก้วพญานาค',
+        rating: '4.9/5',
+        image: 'https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80',
+        review: 'สถานที่ปฏิบัติธรรมบนยอดเขากลางเมืองศรีราชา บรรยากาศสงบ ลมเย็นพัดตลอดวัน ไฮไลต์คือองค์พญานาคขนาดใหญ่และลูกแก้วมณีนาคราชที่สะท้อนภาพวิวเมืองศรีราชาแบบกลับหัว',
+        photoSpot: 'มุมถ่ายรูปลูกแก้วพญานาคสะท้อนวิวเมืองและทะเลศรีราชา',
+        hours: '06:00 – 18:00 น.',
+        cost: 'เข้าชมฟรี (ทำบุญตามศรัทธา)',
+        parking: 'มีลานจอดรถด้านบน ทางขึ้นชันเล็กน้อยขับระมัดระวัง',
+        mapUrl: 'https://www.google.com/maps/search/?api=1&query=สำนักสงฆ์เขาพระครู+ศรีราชา',
+        showInPolaroid: true,
+      },
+      {
+        id: 3,
+        time: '13:15 น.',
+        title: 'คาเฟ่ริมน้ำ - ทานมื้อเที่ยง',
+        emoji: '☕',
+        caption: 'พักจิบกาแฟ เติมพลังมื้อเที่ยง',
+        rating: '4.7/5',
+        image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80',
+        review: 'แวะพักหลบแดดช่วงบ่ายที่คาเฟ่โทนอบอุ่นริมอ่างเก็บน้ำบางพระหรือโซนศรีราชา สั่งอาหารจานเดียว เค้กโฮมเมด และมัทฉะเย็นๆ นั่งพักขาพร้อมอัปรูปลงสตอรี่',
+        photoSpot: 'มุมโต๊ะไม้ริมหน้าต่างรับแสงธรรมชาติ และโซนสวนด้านนอก',
+        hours: '09:00 – 18:00 น.',
+        cost: 'ประมาณ 150 – 300 บาท/คน',
+        parking: 'มีที่จอดรถหน้าร้านสะดวกสบาย',
+        mapUrl: 'https://www.google.com/maps/search/?api=1&query=คาเฟ่ริมน้ำ+บางพระ+ศรีราชา',
+        showInPolaroid: true,
+      },
+      {
+        id: 4,
+        time: '15:00 น.',
+        title: 'เดินรับลมทะเล เกาะลอย ศรีราชา',
+        emoji: '🌊',
+        caption: 'รับลมทะเล & ไหว้เจ้าแม่กวนอิม',
+        rating: '4.6/5',
+        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+        review: 'แลนด์มาร์กคู่เมืองศรีราชา ขับรถข้ามสะพานไปยังเกาะลอยเพื่อเดินเล่นสวนสาธารณะ สักการะเจ้าแม่กวนอิมหยกขาว และแวะดูบ่อเต่าทะเล ช่วงบ่ายแก่ๆ ลมทะเลพัดเย็นสบาย',
+        photoSpot: 'สะพานทางเดินริมทะเล และจุดชมวิวพระอุโบสถบนยอดเขา',
+        hours: '07:00 – 20:00 น.',
+        cost: 'เข้าชมฟรี',
+        parking: 'มีลานจอดรถรอบเกาะลอย',
+        mapUrl: 'https://www.google.com/maps/search/?api=1&query=เกาะลอย+ศรีราชา',
+        showInPolaroid: true,
+      },
+      {
+        id: 5,
+        time: '16:45 น.',
+        title: 'ดูพระอาทิตย์ตก อ่างเก็บน้ำบางพระ',
+        emoji: '🌅',
+        caption: 'Golden Hour ริมอ่างบางพระ',
+        rating: '4.9/5',
+        image: 'https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&fit=crop&w=800&q=80',
+        review: 'จุดไฮไลต์ปิดท้ายช่วงเย็น! แสงอาทิตย์สีทองสะท้อนผิวน้ำและแนวภูเขาด้านหลังสวยงามมาก บรรยากาศเหมือนอยู่ญี่ปุ่น ลมหนาวพัดเย็นๆ เหมาะแก่การปูเสื่อนั่งชิลหรือเดินเล่นบนสันเขื่อน',
+        photoSpot: 'แนวต้นไม้ริมน้ำและสันเขื่อนตอนแสง Golden Hour 17:15 น.',
+        hours: '06:00 – 19:00 น.',
+        cost: 'เข้าชมฟรี',
+        parking: 'จอดรถริมแนวสันเขื่อนได้สะดวก',
+        mapUrl: 'https://www.google.com/maps/search/?api=1&query=อ่างเก็บน้ำบางพระ+ชลบุรี',
+        showInPolaroid: true,
+      },
+      {
+        id: 6,
+        time: '18:00 น.',
+        title: 'แวะทานมื้อเย็น อาหารทะเล',
+        emoji: '🦐',
+        caption: 'ซีฟู้ดสดๆ ปิดทริปแบบฟินๆ',
+        rating: '4.8/5',
+        image: 'https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=800&q=80',
+        review: 'อิ่มอร่อยกับอาหารทะเลสดๆ ย่านบางพระ–ศรีราชา เช่น หมึกน้ำดำ ปลาหมึกผัดไข่เค็ม ต้มยำทะเลน้ำใส และกุ้งอบวุ้นเส้น ราคาน่ารักและได้บรรยากาศริมทะเลตอนค่ำ',
+        photoSpot: 'โต๊ะอาหารซีฟู้ดจัดเต็มพร้อมแสงไฟอุ่นๆ ริมทะเล',
+        hours: '11:00 – 21:30 น.',
+        cost: 'ประมาณ 300 – 500 บาท/คน',
+        parking: 'มีลานจอดรถของร้านอาหาร',
+        mapUrl: 'https://www.google.com/maps/search/?api=1&query=ร้านอาหารทะเล+บางพระ+ศรีราชา',
+        showInPolaroid: true,
+      },
+      {
+        id: 7,
+        time: '19:30 น.',
+        title: 'เดินทางกลับกรุงเทพฯ',
+        emoji: '🏠',
+        caption: 'กลับบ้านพร้อมความทรงจำดีๆ',
+        rating: '5.0/5',
+        image: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80',
+        review: 'ออกเดินทางกลับกรุงเทพฯ โดยสวัสดิภาพ เปิดเพลย์ลิสต์เพลงโปรดคลอเบาๆ ระหว่างทาง ถึงบ้านประมาณ 21:00 – 21:30 น. พักผ่อนเต็มอิ่มพร้อมเริ่มสัปดาห์ใหม่',
+        photoSpot: 'ภาพรวมโพลารอยด์ความทรงจำตลอดทั้งวัน',
+        hours: 'ออกเดินทาง 19:30 น.',
+        cost: 'ค่าทางด่วนขากลับ ~105 บาท',
+        parking: '—',
+        mapUrl: 'https://www.google.com/maps/dir/Bang+Phra+Reservoir/Bangkok',
+        showInPolaroid: false,
+      },
+    ];
+
+    // ---------- 2. ข้อมูลพยากรณ์อากาศ 3 ช่วงเวลา ----------
+    const weatherData = {
+      morning: {
+        icon: '🌅',
+        title: 'ช่วงเช้า (08:00 – 11:30 น.)',
+        temp: '16 – 24°C',
+        sky: 'อากาศเย็นสบาย ลมพัดอ่อนๆ แสงแดดนุ่ม',
+        tip: 'แนะนำใส่เสื้อคลุมบางๆ หรือคาร์ดิแกนโทนพาสเทล ถ่ายรูปที่สวนสัตว์เปิดเขาเขียวจะน่ารักมาก ไม่ร้อนเลย!',
+      },
+      afternoon: {
+        icon: '☀️',
+        title: 'ช่วงบ่าย (12:00 – 15:30 น.)',
+        temp: '29 – 34°C',
+        sky: 'ท้องฟ้าโปร่ง แดดจ้า ลมทะเลแรงขึ้นเล็กน้อย',
+        tip: 'ควรพกแว่นกันแดด หมวก และทาครีมกันแดดก่อนเดินเกาะลอย แนะนำแวะหลบแดดในคาเฟ่ช่วง 13:00–14:30 น. จะสบายที่สุด',
+      },
+      evening: {
+        icon: '🌇',
+        title: 'ช่วงเย็น (16:30 – 19:30 น.)',
+        temp: '21 – 25°C',
+        sky: 'ลมหนาวพัดแรง ท้องฟ้าสีส้มอมชมพูสวยมาก',
+        tip: 'เหมาะแก่การนั่งชิลรับลมดูพระอาทิตย์ตกริมอ่างเก็บน้ำบางพระ หยิบเสื้อคลุมกันลมมาใส่กันหนาวได้เลย!',
+      },
+    };
+
+    // ---------- 3. State & LocalStorage Helpers ----------
+    let checkedTimeline = new Set();
+    let packingItems = [
+      { text: 'เสื้อคลุมกันลม / คาร์ดิแกน', done: false },
+      { text: 'แว่นกันแดด', done: false },
+      { text: 'พาวเวอร์แบงก์ & สายชาร์จ', done: false },
+      { text: 'พัดลมจิ๋วพกพา', done: false },
+      { text: 'ครีมกันแดด', done: false },
+      { text: 'ยาดม & ทิชชูเปียก', done: false },
+    ];
+    let peopleCount = 4;
+
+    function loadSavedState() {
+      try {
+        const savedChecks = JSON.parse(localStorage.getItem('sriracha_timeline_checks') || '[]');
+        if (Array.isArray(savedChecks)) checkedTimeline = new Set(savedChecks);
+
+        const savedPacking = JSON.parse(localStorage.getItem('sriracha_packing_items') || 'null');
+        if (Array.isArray(savedPacking) && savedPacking.length > 0) packingItems = savedPacking;
+      } catch (e) {
+        // กรณี iFrame ไม่รองรับ localStorage ให้ใช้ค่าเริ่มต้นในหน่วยความจำ
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem('sriracha_timeline_checks', JSON.stringify([...checkedTimeline]));
+        localStorage.setItem('sriracha_packing_items', JSON.stringify(packingItems));
+      } catch (e) {
+        // ข้ามการบันทึกหากถูกจำกัดสิทธิ์
+      }
+    }
+
+    // ---------- 4. สร้างเกล็ดหิมะ/ลมหนาวใน Hero ----------
+    function createSnowflakes() {
+      const container = document.getElementById('snow-container');
+      const symbols = ['❄', '✦', '•', '✧'];
+      for (let i = 0; i < 18; i++) {
+        const el = document.createElement('span');
+        el.className = 'snowflake';
+        el.textContent = symbols[i % symbols.length];
+        el.style.left = Math.random() * 100 + '%';
+        el.style.fontSize = (10 + Math.random() * 12) + 'px';
+        el.style.animationDuration = (7 + Math.random() * 9) + 's';
+        el.style.animationDelay = (Math.random() * 8) + 's';
+        container.appendChild(el);
+      }
+    }
+
+    // ---------- 5. Countdown Timer ----------
+    function updateCountdown() {
+      const target = new Date('2026-12-27T08:30:00+07:00').getTime();
+      const now = Date.now();
+      const diff = target - now;
+
+      if (diff <= 0) {
+        document.getElementById('countdown-label').textContent = '🎉 ถึงวันออกเดินทางแล้ว! ขอให้เที่ยวให้สนุกนะ';
+        document.getElementById('cd-days').textContent = '00';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-mins').textContent = '00';
+        document.getElementById('cd-secs').textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+    }
+
+    // ---------- 6. Weather Tabs ----------
+    function switchWeatherTab(period) {
+      const data = weatherData[period];
+      const container = document.getElementById('weather-tab-content');
+      container.innerHTML = `
+        <div class="text-4xl sm:text-5xl bg-white w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex items-center justify-center shadow-sm shrink-0">
+          ${data.icon}
+        </div>
+        <div class="flex-1">
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <h3 class="font-mali font-bold text-lg text-inkBrown">${data.title}</h3>
+            <span class="font-mali font-bold text-sm bg-white text-skyDeep px-3 py-0.5 rounded-full border border-pastelBlue/40">${data.temp}</span>
+          </div>
+          <p class="text-sm text-inkMuted mb-1.5">${data.sky}</p>
+          <p class="text-sm text-inkBrown bg-white/80 rounded-xl px-3.5 py-2 border border-pastelBlue/25">
+            <strong class="font-mali text-coralPink">💡 คำแนะนำ:</strong> ${data.tip}
+          </p>
+        </div>
+      `;
+
+      // อัปเดตสไตล์ปุ่มแท็บ
+      ['morning', 'afternoon', 'evening'].forEach((key) => {
+        const btn = document.getElementById('tab-' + key);
+        if (key === period) {
+          btn.className = 'weather-tab flex-1 sm:flex-none font-mali font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full transition-all cursor-pointer bg-skyDeep text-white shadow-sm';
+        } else {
+          btn.className = 'weather-tab flex-1 sm:flex-none font-mali font-semibold text-sm sm:text-base px-5 py-2.5 rounded-full transition-all cursor-pointer bg-cream text-inkBrown hover:bg-pastelBlue/30';
+        }
+      });
+    }
+
+    // ---------- 7. Render Polaroid Gallery & Timeline ----------
+    function renderPolaroids() {
+      const gallery = document.getElementById('polaroid-gallery');
+      const polaroidPlaces = tripPlaces.filter((p) => p.showInPolaroid);
+
+      gallery.innerHTML = polaroidPlaces.map((place, idx) => {
+        const tilt = idx % 2 === 0 ? '-rotate-2' : 'rotate-2';
+        const fallbackUrl = `https://placehold.co/400x300/A5C9D7/FFFFFF?text=${encodeURIComponent(place.title)}`;
+        return `
+          <div onclick="openModal(${place.id})"
+            class="polaroid-card relative bg-white p-2.5 pb-4 rounded-xl paper-shadow border border-stone-200/80 cursor-pointer ${tilt}">
+            <!-- เทปกาวด้านบน -->
+            <div class="washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 w-14 h-5 rounded-sm ${idx % 2 === 0 ? 'rotate-2' : '-rotate-2'}"></div>
+            <div class="aspect-[4/3] rounded-lg overflow-hidden bg-pastelBlue/20 mb-2.5">
+              <img src="${place.image}" alt="${place.title}" loading="lazy"
+                onerror="this.onerror=null;this.src='${fallbackUrl}';"
+                class="w-full h-full object-cover" />
+            </div>
+            <div class="text-center px-1">
+              <div class="font-mali font-bold text-xs sm:text-sm text-inkBrown leading-snug">${place.caption}</div>
+              <div class="text-[11px] text-inkMuted mt-0.5">${place.time} • ⭐ ${place.rating}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderTimeline() {
+      const list = document.getElementById('timeline-list');
+      list.innerHTML = tripPlaces.map((place) => {
+        const isChecked = checkedTimeline.has(place.id);
+        return `
+          <div id="timeline-item-${place.id}" onclick="openModal(${place.id})"
+            class="group flex items-center gap-3 sm:gap-4 bg-softPeach hover:bg-[#fbd2c2] border-2 ${isChecked ? 'border-skyDeep/50 opacity-85' : 'border-white'} rounded-full px-4 sm:px-5 py-3 sm:py-3.5 paper-shadow transition-all duration-200 hover:-translate-y-0.5 cursor-pointer">
+            <!-- ช่องติ๊กถูก ✓ -->
+            <button type="button" onclick="toggleTimelineCheck(event, ${place.id})" aria-label="เช็กอิน ${place.title}"
+              class="w-8 h-8 rounded-full flex items-center justify-center shrink-0 border-2 transition cursor-pointer ${
+                isChecked
+                  ? 'bg-skyDeep border-skyDeep text-white scale-105'
+                  : 'bg-white border-coralPink/60 text-transparent hover:border-coralPink'
+              }">
+              <span class="font-bold text-sm">✓</span>
+            </button>
+
+            <!-- เวลา -->
+            <span class="font-mali font-bold text-xs sm:text-sm bg-white/90 text-coralPink px-3 py-1 rounded-full shrink-0 shadow-xs">
+              ${place.time}
+            </span>
+
+            <!-- ชื่อสถานที่ -->
+            <div class="flex-1 min-w-0">
+              <div class="font-mali font-bold text-sm sm:text-base text-inkBrown truncate ${isChecked ? 'line-through text-inkMuted' : ''}">
+                ${place.emoji} ${place.title}
+              </div>
+            </div>
+
+            <!-- ไอคอนดูรีวิว -->
+            <span class="hidden sm:inline-flex items-center text-xs font-mali text-inkMuted group-hover:text-skyDeep shrink-0 pr-1">
+              ดูรีวิว →
+            </span>
+          </div>
+        `;
+      }).join('');
+
+      updateProgress();
+    }
+
+    function toggleTimelineCheck(event, id) {
+      event.stopPropagation(); // ไม่ให้เปิด Modal เมื่อกดติ๊กถูก
+      if (checkedTimeline.has(id)) {
+        checkedTimeline.delete(id);
+      } else {
+        checkedTimeline.add(id);
+      }
+      saveState();
+      renderTimeline();
+    }
+
+    function resetTimelineChecks() {
+      checkedTimeline.clear();
+      saveState();
+      renderTimeline();
+    }
+
+    function updateProgress() {
+      const total = tripPlaces.length;
+      const done = checkedTimeline.size;
+      const percent = Math.round((done / total) * 100);
+      document.getElementById('progress-text').textContent = `เที่ยวครบแล้ว ${done}/${total} จุด`;
+      document.getElementById('progress-bar').style.width = percent + '%';
+    }
+
+    // ---------- 8. Modal รีวิวสถานที่ ----------
+    function openModal(id) {
+      const place = tripPlaces.find((p) => p.id === id);
+      if (!place) return;
+
+      const fallbackUrl = `https://placehold.co/800x500/A5C9D7/FFFFFF?text=${encodeURIComponent(place.title)}`;
+      const imgEl = document.getElementById('modal-img');
+      imgEl.src = place.image;
+      imgEl.alt = place.title;
+      imgEl.onerror = () => { imgEl.onerror = null; imgEl.src = fallbackUrl; };
+
+      document.getElementById('modal-time-badge').textContent = `${place.emoji} ${place.time}`;
+      document.getElementById('modal-title').textContent = place.title;
+      document.getElementById('modal-rating').textContent = `⭐ ${place.rating}`;
+      document.getElementById('modal-review').textContent = place.review;
+      document.getElementById('modal-photo-spot').textContent = place.photoSpot;
+      document.getElementById('modal-hours').textContent = place.hours;
+      document.getElementById('modal-cost').textContent = place.cost;
+      document.getElementById('modal-parking').textContent = place.parking;
+      document.getElementById('modal-map-link').href = place.mapUrl;
+
+      const modal = document.getElementById('place-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('place-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function closeModalOnBackdrop(event) {
+      if (event.target.id === 'place-modal') closeModal();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // ---------- 9. ไฮไลต์การ์ดจากแผนที่เส้นทาง ----------
+    function highlightTimelineItem(id) {
+      const el = document.getElementById('timeline-item-' + id);
+      if (!el) return;
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      el.classList.remove('timeline-highlight');
+      void el.offsetWidth; // trigger reflow
+      el.classList.add('timeline-highlight');
+      setTimeout(() => el.classList.remove('timeline-highlight'), 2800);
+    }
+
+    // ---------- 10. เช็กลิสต์ของที่ต้องเตรียม ----------
+    function renderPackingList() {
+      const container = document.getElementById('packing-list');
+      container.innerHTML = packingItems.map((item, idx) => `
+        <label class="flex items-center justify-between gap-3 bg-cream hover:bg-pastelBlue/15 rounded-2xl px-4 py-2.5 cursor-pointer transition border border-transparent hover:border-pastelBlue/40">
+          <div class="flex items-center gap-3">
+            <input type="checkbox" ${item.done ? 'checked' : ''} onchange="togglePackingItem(${idx})"
+              class="w-5 h-5 accent-[#5A9EC9] rounded cursor-pointer" />
+            <span class="text-sm sm:text-base ${item.done ? 'line-through text-inkMuted' : 'text-inkBrown'}">${item.text}</span>
+          </div>
+          <button type="button" onclick="deletePackingItem(event, ${idx})" aria-label="ลบรายการ"
+            class="text-xs text-inkMuted hover:text-coralPink px-1.5 py-0.5 cursor-pointer">✕</button>
+        </label>
+      `).join('');
+
+      const doneCount = packingItems.filter((i) => i.done).length;
+      document.getElementById('packing-count').textContent = `เตรียมแล้ว ${doneCount}/${packingItems.length}`;
+    }
+
+    function togglePackingItem(idx) {
+      packingItems[idx].done = !packingItems[idx].done;
+      saveState();
+      renderPackingList();
+    }
+
+    function deletePackingItem(event, idx) {
+      event.preventDefault();
+      event.stopPropagation();
+      packingItems.splice(idx, 1);
+      saveState();
+      renderPackingList();
+    }
+
+    function addPackingItem(event) {
+      event.preventDefault();
+      const input = document.getElementById('new-packing-input');
+      const text = input.value.trim();
+      if (!text) return;
+      packingItems.push({ text, done: false });
+      input.value = '';
+      saveState();
+      renderPackingList();
+    }
+
+    // ---------- 11. คำนวณงบประมาณทริป ----------
+    function changePeople(delta) {
+      peopleCount = Math.max(1, Math.min(20, peopleCount + delta));
+      document.getElementById('people-count').textContent = peopleCount;
+      updateBudget();
+    }
+
+    function updateBudget() {
+      const fuel = Number(document.getElementById('slider-fuel').value);
+      const food = Number(document.getElementById('slider-food').value);
+      const ticket = Number(document.getElementById('slider-ticket').value);
+
+      const total = fuel + food + ticket;
+      const perPerson = Math.ceil(total / peopleCount);
+
+      document.getElementById('val-fuel').textContent = fuel.toLocaleString('th-TH') + ' ฿';
+      document.getElementById('val-food').textContent = food.toLocaleString('th-TH') + ' ฿';
+      document.getElementById('val-ticket').textContent = ticket.toLocaleString('th-TH') + ' ฿';
+      document.getElementById('total-budget').textContent = total.toLocaleString('th-TH') + ' ฿';
+      document.getElementById('per-person-budget').textContent = perPerson.toLocaleString('th-TH') + ' ฿';
+    }
+
+    // ---------- เริ่มทำงานเมื่อโหลดหน้าเว็บ ----------
+    window.addEventListener('DOMContentLoaded', () => {
+      loadSavedState();
+      createSnowflakes();
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+      switchWeatherTab('morning');
+      renderPolaroids();
+      renderTimeline();
+      renderPackingList();
+      updateBudget();
+    });
+  </script>
+</body>
+</html>
